@@ -1,0 +1,101 @@
+{
+  "best_model": "parseq",
+  "results": [
+    {
+      "model_name": "trocr_base_handwritten",
+      "avg_latency_ms": 115.29,
+      "raw": {
+        "num_samples": 741,
+        "cer": 0.580862,
+        "wer": 1.584928,
+        "exact_match": 0.095816,
+        "dangerous_substitution_rate": 0.016194,
+        "dangerous_substitution_count": 12,
+        "abstain_rate": 0.0,
+        "invalid_oov_rate": 0.887989
+      },
+      "postprocessed": {
+        "num_samples": 741,
+        "cer": 0.519968,
+        "wer": 0.898325,
+        "exact_match": 0.368421,
+        "dangerous_substitution_rate": 0.452092,
+        "dangerous_substitution_count": 335,
+        "abstain_rate": 0.0,
+        "invalid_oov_rate": 0.179487
+      }
+    },
+    {
+      "model_name": "trocr_large_handwritten",
+      "avg_latency_ms": 216.61,
+      "raw": {
+        "num_samples": 741,
+        "cer": 0.510874,
+        "wer": 1.547847,
+        "exact_match": 0.044534,
+        "dangerous_substitution_rate": 0.006748,
+        "dangerous_substitution_count": 5,
+        "abstain_rate": 0.0,
+        "invalid_oov_rate": 0.948718
+      },
+      "postprocessed": {
+        "num_samples": 741,
+        "cer": 0.407078,
+        "wer": 0.739234,
+        "exact_match": 0.449393,
+        "dangerous_substitution_rate": 0.377868,
+        "dangerous_substitution_count": 280,
+        "abstain_rate": 0.0,
+        "invalid_oov_rate": 0.17274
+      }
+    },
+    {
+      "model_name": "parseq",
+      "avg_latency_ms": 30.82,
+      "raw": {
+        "num_samples": 741,
+        "cer": 0.250494,
+        "wer": 0.705742,
+        "exact_match": 0.331984,
+        "dangerous_substitution_rate": 0.053981,
+        "dangerous_substitution_count": 40,
+        "abstain_rate": 0.0,
+        "invalid_oov_rate": 0.614035
+      },
+      "postprocessed": {
+        "num_samples": 741,
+        "cer": 0.269276,
+        "wer": 0.423445,
+        "exact_match": 0.608637,
+        "dangerous_substitution_rate": 0.323887,
+        "dangerous_substitution_count": 240,
+        "abstain_rate": 0.0,
+        "invalid_oov_rate": 0.067476
+      }
+    },
+    {
+      "model_name": "qwen2_vl_2b",
+      "avg_latency_ms": 396.0,
+      "raw": {
+        "num_samples": 741,
+        "cer": 0.273626,
+        "wer": 0.636364,
+        "exact_match": 0.380567,
+        "dangerous_substitution_rate": 0.066127,
+        "dangerous_substitution_count": 49,
+        "abstain_rate": 0.0,
+        "invalid_oov_rate": 0.553306
+      },
+      "postprocessed": {
+        "num_samples": 741,
+        "cer": 0.286872,
+        "wer": 0.447368,
+        "exact_match": 0.578947,
+        "dangerous_substitution_rate": 0.361673,
+        "dangerous_substitution_count": 268,
+        "abstain_rate": 0.0,
+        "invalid_oov_rate": 0.059379
+      }
+    }
+  ]
+}

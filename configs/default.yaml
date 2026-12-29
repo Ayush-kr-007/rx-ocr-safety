@@ -1,0 +1,50 @@
+# Default configuration with placeholders for dataset-specific paths and schemas.
+# Update these values once the dataset structure is inspected.
+
+seed: 42
+
+data:
+  train_dir: "Dataset/Dataset/Train_Set"
+  train_labels_csv: "Dataset/Dataset/Train_Label.csv"
+  image_col: "Images"
+  label_col: "Text"
+  test_dir: "Dataset/Dataset/Test_Set_500"
+  test_labels_csv: "Dataset/Dataset/Test_Label_500.csv"
+  lexicon_path: "Dataset/lexicon_train.txt"
+  val_split_ratio: 0.15
+  stratify_by_label: true
+
+preprocessing:
+  target_height: 384
+  target_width: 384
+  grayscale: false
+  normalize_text: true
+
+lexicon:
+  fuzzy_cutoff: 70.0                   # Minimum similarity (0-100) to snap to lexicon
+  dangerous_substitution_threshold: 0.0 # Any mismatch that resolves to a different valid medicine
+
+models:
+  selected_model: "parseq"    # Set after Task 1 validation comparison
+  weights_dir: "weights"
+  candidates:
+    - name: "trocr_base_handwritten"
+      backend: "trocr"
+      model_id_or_path: "microsoft/trocr-base-handwritten"
+    - name: "trocr_large_handwritten"
+      backend: "trocr"
+      model_id_or_path: "microsoft/trocr-large-handwritten"
+    - name: "parseq"
+      backend: "parseq"
+      model_id_or_path: "baudm/parseq"
+    - name: "qwen2_vl_2b"
+      backend: "vlm"
+      model_id_or_path: "Qwen/Qwen2-VL-2B-Instruct"
+
+rl:
+  exact_match_reward: 1.0
+  partial_cer_weight: 0.5
+  abstain_reward: -0.1
+  invalid_word_penalty: -0.5
+  dangerous_substitution_penalty: -5.0
+  kl_beta: 0.05

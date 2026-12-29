@@ -1,0 +1,85 @@
+{
+  "images": {
+    "total_images_scanned": 4445,
+    "extensions": {
+      ".jpg": 4445
+    },
+    "modes": {
+      "RGB": 4445
+    },
+    "width_stats": {
+      "min": 512,
+      "max": 512,
+      "mean": 512.0
+    },
+    "height_stats": {
+      "min": 512,
+      "max": 512,
+      "mean": 512.0
+    },
+    "corrupt_count": 0,
+    "corrupt_samples": []
+  },
+  "labels": {
+    "total_rows": 4445,
+    "columns": [
+      "Images",
+      "Text"
+    ],
+    "resolved_image_col": "Images",
+    "resolved_label_col": "Text",
+    "missing_image_entries": 0,
+    "missing_label_entries": 0,
+    "unique_raw_labels": 1318,
+    "unique_normalized_labels": 1142,
+    "top_10_labels": [
+      [
+        "tablet",
+        134
+      ],
+      [
+        "napa",
+        133
+      ],
+      [
+        "omeprazole",
+        102
+      ],
+      [
+        "diet",
+        95
+      ],
+      [
+        "nexe",
+        85
+      ],
+      [
+        "voltalin",
+        79
+      ],
+      [
+        "injection",
+        69
+      ],
+      [
+        "neuro-b",
+        67
+      ],
+      [
+        "emistat",
+        67
+      ],
+      [
+        "dexter",
+        62
+      ]
+    ],
+    "singleton_label_count": 683,
+    "char_vocab_size": 69,
+    "char_vocab": " %()-./012345678:ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+    "lexicon_size": 1142,
+    "labels_in_lexicon_count": 4445,
+    "labels_in_lexicon_rate": 1.0,
+    "oov_unique_labels_sample": []
+  }
+}

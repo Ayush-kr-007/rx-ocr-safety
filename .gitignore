@@ -1,0 +1,13 @@
+# Never commit the dataset (confidentiality + size)
+Dataset/
+dataset/
+Dataset.zip
+rx_ocr_project.zip
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/

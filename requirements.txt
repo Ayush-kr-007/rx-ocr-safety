@@ -1,0 +1,19 @@
+# Core runtime dependencies (keep lightweight for clean-environment predict.py)
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=10.0.0
+PyYAML>=6.0
+rapidfuzz>=3.0.0
+jiwer>=3.0.0
+
+# Model inference & open-weight backends (pin exact versions before final submission)
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.40.0
+timm>=0.9.0
+accelerate>=0.28.0
+einops>=0.7.0
+pytorch-lightning>=2.0.0
+
+# Testing
+pytest>=7.4.0
